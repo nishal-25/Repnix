@@ -1,112 +1,36 @@
-export * from "./AbortMultipartUploadCommand";
-export * from "./CompleteMultipartUploadCommand";
-export * from "./CopyObjectCommand";
-export * from "./CreateBucketCommand";
-export * from "./CreateBucketMetadataConfigurationCommand";
-export * from "./CreateBucketMetadataTableConfigurationCommand";
-export * from "./CreateMultipartUploadCommand";
-export * from "./CreateSessionCommand";
-export * from "./DeleteBucketAnalyticsConfigurationCommand";
-export * from "./DeleteBucketCommand";
-export * from "./DeleteBucketCorsCommand";
-export * from "./DeleteBucketEncryptionCommand";
-export * from "./DeleteBucketIntelligentTieringConfigurationCommand";
-export * from "./DeleteBucketInventoryConfigurationCommand";
-export * from "./DeleteBucketLifecycleCommand";
-export * from "./DeleteBucketMetadataConfigurationCommand";
-export * from "./DeleteBucketMetadataTableConfigurationCommand";
-export * from "./DeleteBucketMetricsConfigurationCommand";
-export * from "./DeleteBucketOwnershipControlsCommand";
-export * from "./DeleteBucketPolicyCommand";
-export * from "./DeleteBucketReplicationCommand";
-export * from "./DeleteBucketTaggingCommand";
-export * from "./DeleteBucketWebsiteCommand";
-export * from "./DeleteObjectAnnotationCommand";
-export * from "./DeleteObjectCommand";
-export * from "./DeleteObjectTaggingCommand";
-export * from "./DeleteObjectsCommand";
-export * from "./DeletePublicAccessBlockCommand";
-export * from "./GetBucketAbacCommand";
-export * from "./GetBucketAccelerateConfigurationCommand";
-export * from "./GetBucketAclCommand";
-export * from "./GetBucketAnalyticsConfigurationCommand";
-export * from "./GetBucketCorsCommand";
-export * from "./GetBucketEncryptionCommand";
-export * from "./GetBucketIntelligentTieringConfigurationCommand";
-export * from "./GetBucketInventoryConfigurationCommand";
-export * from "./GetBucketLifecycleConfigurationCommand";
-export * from "./GetBucketLocationCommand";
-export * from "./GetBucketLoggingCommand";
-export * from "./GetBucketMetadataConfigurationCommand";
-export * from "./GetBucketMetadataTableConfigurationCommand";
-export * from "./GetBucketMetricsConfigurationCommand";
-export * from "./GetBucketNotificationConfigurationCommand";
-export * from "./GetBucketOwnershipControlsCommand";
-export * from "./GetBucketPolicyCommand";
-export * from "./GetBucketPolicyStatusCommand";
-export * from "./GetBucketReplicationCommand";
-export * from "./GetBucketRequestPaymentCommand";
-export * from "./GetBucketTaggingCommand";
-export * from "./GetBucketVersioningCommand";
-export * from "./GetBucketWebsiteCommand";
-export * from "./GetObjectAclCommand";
-export * from "./GetObjectAnnotationCommand";
-export * from "./GetObjectAttributesCommand";
-export * from "./GetObjectCommand";
-export * from "./GetObjectLegalHoldCommand";
-export * from "./GetObjectLockConfigurationCommand";
-export * from "./GetObjectRetentionCommand";
-export * from "./GetObjectTaggingCommand";
-export * from "./GetObjectTorrentCommand";
-export * from "./GetPublicAccessBlockCommand";
-export * from "./HeadBucketCommand";
-export * from "./HeadObjectCommand";
-export * from "./ListBucketAnalyticsConfigurationsCommand";
-export * from "./ListBucketIntelligentTieringConfigurationsCommand";
-export * from "./ListBucketInventoryConfigurationsCommand";
-export * from "./ListBucketMetricsConfigurationsCommand";
-export * from "./ListBucketsCommand";
-export * from "./ListDirectoryBucketsCommand";
-export * from "./ListMultipartUploadsCommand";
-export * from "./ListObjectAnnotationsCommand";
-export * from "./ListObjectVersionsCommand";
-export * from "./ListObjectsCommand";
-export * from "./ListObjectsV2Command";
-export * from "./ListPartsCommand";
-export * from "./PutBucketAbacCommand";
-export * from "./PutBucketAccelerateConfigurationCommand";
-export * from "./PutBucketAclCommand";
-export * from "./PutBucketAnalyticsConfigurationCommand";
-export * from "./PutBucketCorsCommand";
-export * from "./PutBucketEncryptionCommand";
-export * from "./PutBucketIntelligentTieringConfigurationCommand";
-export * from "./PutBucketInventoryConfigurationCommand";
-export * from "./PutBucketLifecycleConfigurationCommand";
-export * from "./PutBucketLoggingCommand";
-export * from "./PutBucketMetricsConfigurationCommand";
-export * from "./PutBucketNotificationConfigurationCommand";
-export * from "./PutBucketOwnershipControlsCommand";
-export * from "./PutBucketPolicyCommand";
-export * from "./PutBucketReplicationCommand";
-export * from "./PutBucketRequestPaymentCommand";
-export * from "./PutBucketTaggingCommand";
-export * from "./PutBucketVersioningCommand";
-export * from "./PutBucketWebsiteCommand";
-export * from "./PutObjectAclCommand";
-export * from "./PutObjectAnnotationCommand";
-export * from "./PutObjectCommand";
-export * from "./PutObjectLegalHoldCommand";
-export * from "./PutObjectLockConfigurationCommand";
-export * from "./PutObjectRetentionCommand";
-export * from "./PutObjectTaggingCommand";
-export * from "./PutPublicAccessBlockCommand";
-export * from "./RenameObjectCommand";
-export * from "./RestoreObjectCommand";
-export * from "./SelectObjectContentCommand";
-export * from "./UpdateBucketMetadataAnnotationTableConfigurationCommand";
-export * from "./UpdateBucketMetadataInventoryTableConfigurationCommand";
-export * from "./UpdateBucketMetadataJournalTableConfigurationCommand";
-export * from "./UpdateObjectEncryptionCommand";
-export * from "./UploadPartCommand";
-export * from "./UploadPartCopyCommand";
-export * from "./WriteGetObjectResponseCommand";
+/**
+ * <note>
+ *             <p>For information about using the Amazon S3 API—including authentication, signing requests, code examples, and error handling—see the <a href="https://docs.aws.amazon.com/AmazonS3/latest/developerguide/Welcome.html">Amazon S3 Developer Guide</a>.</p>
+ *          </note>
+ *          <p>Welcome to the <i>Amazon S3 API Reference</i>. This guide explains the Amazon Simple Storage Service (Amazon S3)
+ *       application programming interface (API).</p>
+ *          <p>Welcome to the <i>Amazon S3 API Reference</i>. This guide explains the Amazon Simple Storage Service (Amazon S3)
+ *       application programming interface (API).</p>
+ *          <p>You can use any toolkit that supports HTTP to use the REST API. You can even use a browser
+ *       to fetch objects, as long as they are anonymously readable.</p>
+ *          <p>The REST API uses the standard HTTP headers and status codes, so that standard browsers and toolkits work as expected. In some areas, we have added functionality to HTTP (for example, we added headers to support access control). In these cases, we have done our best to add the new functionality in a way that matched the style of standard HTTP usage.</p>
+ *          <p>The current version of the Amazon S3 API is <code>2006-03-01</code>.</p>
+ *          <p>Amazon S3 supports the REST API.</p>
+ *          <note>
+ *             <p>Support for SOAP over HTTP is deprecated, but it is still available over HTTPS.
+ *         However, new Amazon S3 features will not be supported for SOAP. We recommend that
+ *         you use either this REST API or the Amazon Web Services SDKs.</p>
+ *          </note>
+ *
+ * @packageDocumentation
+ */
+export * from "./S3Client";
+export * from "./S3";
+export type { ClientInputEndpointParameters } from "./endpoint/EndpointParameters";
+export type { RuntimeExtension } from "./runtimeExtensions";
+export type { S3ExtensionConfiguration } from "./extensionConfiguration";
+export * from "./commands";
+export { Command as $Command } from "@smithy/core/client";
+export * from "./pagination";
+export * from "./waiters";
+export * from "./schemas/schemas_0";
+export * from "./models/enums";
+export * from "./models/errors";
+export * from "./models/models_0";
+export * from "./models/models_1";
+export { S3ServiceException } from "./models/S3ServiceException";
